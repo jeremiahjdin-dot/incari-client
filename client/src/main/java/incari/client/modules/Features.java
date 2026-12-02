@@ -38,7 +38,7 @@ import incari.features.weatherchanger.WeatherChanger;
 import incari.features.zoom.Zoom;
 import incari.framework.Module;
 import java.util.List;
-
+import incari.client.modules.BaseFinder
 /**
  * Every feature module in the build, in the order the module menu lists them within a category. A
  * new feature is a {@code features/<name>} project, a line in {@code :client}'s dependencies, and a
@@ -87,5 +87,6 @@ final class Features {
                 new WaypointsModule(),
                 new SchematicsModule(),
                 new ShulkerTooltips());
+                new BaseFinder());
     }
 }
